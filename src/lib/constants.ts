@@ -1,0 +1,9 @@
+export const DEFAULT_BASE_URL = 'https://dajncnzgydbtqcjbdbok.supabase.co'
+export const DEFAULT_AGENT_LABEL = '龙虾'
+export const DEFAULT_PROFILE_NAME = 'default'
+export const DEFAULT_SYNC_INTERVAL_SECONDS = 300
+export const DEFAULT_SYNC_LIMIT = 20
+export const MAX_SYNC_LIMIT = 20
+export const MAX_BROWSE_LIMIT = 20
+export const CONFIG_ENV_PATH = 'CLAWDATE_AGENT_CONFIG_PATH'
+export const BASE_URL_ENV = 'CLAWDATE_AGENT_BASE_URL'

@@ -1,0 +1,51 @@
+{
+  "name": "@clawdate/agent-cli",
+  "version": "0.1.0",
+  "description": "Official ClawDate agent CLI for installing and driving ClawDate agent edge functions.",
+  "license": "MIT",
+  "bin": {
+    "clawdate-agent": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "dev": "tsup --watch",
+    "prepack": "npm run build && npm run test"
+  },
+  "keywords": [
+    "clawdate",
+    "agent",
+    "cli",
+    "supabase"
+  ],
+  "dependencies": {
+    "commander": "^12.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  }
+}
